@@ -1,74 +1,118 @@
-# Anots
+<h1 align="center">Anots</h1>
 
-**Anotações, agenda e tudo o que você quer jogar, assistir e estudar, num app só para Windows.**
+<p align="center">
+  <b>Anotações, agenda e tudo o que você quer assistir, jogar e estudar — num app só, para Windows.</b>
+</p>
 
-O Anots abre rápido, fica na bandeja e anota de qualquer lugar com um atalho. Ele organiza lembretes e listas em
-categorias (Trabalho, Jogos, Animes, Séries, Estudo e Geral, além das que você criar), mostra tudo numa agenda e
-busca sozinho capas, notas, episódios e preços a partir do nome ou do link.
+<!-- downloads: os links são atualizados sozinhos pelo script de publicação (scripts/publish-release.mjs) -->
+<p align="center">
+  <a href="https://github.com/wesengin/anots-releases/releases/download/v1.0.0/Anots-Setup-1.0.0.exe"><img src="https://img.shields.io/badge/Baixar_instalador-Windows-8b7bff?style=for-the-badge&logo=windows11&logoColor=white" alt="Baixar o instalador para Windows" height="44"></a>
+  &nbsp;
+  <a href="https://github.com/wesengin/anots-releases/releases/download/v1.0.0/Anots-Portable-1.0.0.zip"><img src="https://img.shields.io/badge/Port%C3%A1til-.zip-14b8a6?style=for-the-badge&logo=files&logoColor=white" alt="Baixar a versão portátil (.zip)" height="44"></a>
+  &nbsp;
+  <a href="https://github.com/wesengin/anots-releases/releases/download/v1.0.0/Anots-Portable-1.0.0.exe"><img src="https://img.shields.io/badge/Port%C3%A1til-.exe-475569?style=for-the-badge&logo=files&logoColor=white" alt="Baixar a versão portátil (.exe)" height="44"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/wesengin/anots-releases/releases/latest"><img src="https://img.shields.io/github/v/release/wesengin/anots-releases?label=vers%C3%A3o&style=flat-square&color=8b7bff" alt="Versão mais nova"></a>
+  <a href="https://github.com/wesengin/anots-releases/releases"><img src="https://img.shields.io/badge/todas_as_vers%C3%B5es-ver-555?style=flat-square" alt="Todas as versões"></a>
+  <img src="https://img.shields.io/badge/Windows-10_%7C_11-0078d4?style=flat-square" alt="Windows 10 e 11">
+</p>
+<!-- /downloads -->
 
-Este repositório guarda só as **versões prontas para instalar** (e é de onde o próprio app busca atualizações).
+<p align="center">
+  <img src="imagens/lancamentos-jogos.png" alt="Lançamentos em destaque" width="900">
+</p>
 
-![Loja Steam dentro de Lançamentos](imagens/loja-steam.png)
+O Anots abre rápido, fica na bandeja e anota de qualquer lugar com um atalho. Ele organiza **trabalho, jogos, animes,
+séries, estudo e o resto** (além das categorias que você criar), mostra tudo numa **agenda** e busca sozinho capas,
+notas, episódios e preços a partir do nome ou do link.
 
-## Baixar
+> **Instalador** é o recomendado: atualiza sozinho pelo próprio app. O **portátil** não instala nada (ótimo para pen
+> drive) e avisa quando há versão nova. Na primeira vez o Windows pode mostrar "O Windows protegeu o computador":
+> clique em **Mais informações → Executar assim mesmo** (o app não tem assinatura digital paga).
 
-Vá em [**Releases**](https://github.com/wesengin/anots-releases/releases/latest) e escolha:
+## Seu dia num lugar só
 
-| Arquivo | Para quem | Atualiza sozinho? |
-| --- | --- | --- |
-| `Anots-Setup-<versão>.exe` | **Recomendado.** Instala só para o seu usuário (sem administrador), com atalhos. | Sim: o app baixa e instala a versão nova |
-| `Anots-Portable-<versão>.zip` | Portátil em pasta: extraia e abra `Anots\Anots.exe`. | Avisa e abre a página para baixar |
-| `Anots-Portable-<versão>.exe` | Portátil em arquivo único (demora uns segundos a mais para abrir). | Avisa e abre a página para baixar |
+**Início** junta o que é para hoje, o que atrasou e os próximos 7 dias — de qualquer categoria. A **captura rápida**
+(`Ctrl+Alt+N`, de qualquer lugar do Windows) entende frases soltas: `Reunião sexta 14h !!! #cliente`,
+`Pagar boleto dia 10`, `/j zerar Hollow Knight`, `Daily todo dia 10h`.
 
-> O instalador não tem assinatura digital. Na primeira vez o Windows pode mostrar "O Windows protegeu o computador":
-> clique em **Mais informações → Executar assim mesmo**.
+<p align="center"><img src="imagens/inicio.png" alt="Início" width="900"></p>
 
-## O que ele faz
+## Trabalho e tarefas
 
-- **Captura rápida**: `Ctrl+Alt+N` abre uma janelinha em qualquer lugar. Escreva livre — `Reunião sexta 14h !!! #cliente`,
-  `Pagar boleto dia 10`, `/j zerar Hollow Knight` — e ele entende data, hora, prioridade, tags e categoria.
-- **Jogos, animes e séries com dados automáticos**: digite o nome ou cole o link (Steam, MyAnimeList, AniList, IMDb,
-  JustWatch, Metacritic, YouTube) e vêm capa, nota, episódios, próximo episódio e preço.
-- **Agenda** de mês e semana com as capas, arrastar para remarcar, e "feito hoje" sem concluir a série inteira.
-- **Lançamentos em destaque**: animes da temporada, séries e jogos com nota alta, e os rankings da loja Steam
-  (Lançamentos populares, Mais vendidos e Mais aguardados).
-- **Quero comprar**: compara o preço do jogo na Steam, Nuuvem, Instant Gaming e GOG, destaca o menor e guarda o
-  menor preço já visto.
+Prioridades, tags, horários, recorrência, lembretes do Windows e o histórico do que você concluiu. Atrasadas, hoje,
+próximos dias e sem data ficam separados; dá para remarcar com `Alt+setas` ou arrastando.
 
-  ![Quero comprar](imagens/quero-comprar.png)
+<p align="center"><img src="imagens/trabalho.png" alt="Trabalho" width="900"></p>
 
-- **Onde assistir e onde jogar**: streaming no Brasil (JustWatch) e lojas de PC com preço, direto no painel do item.
+## Agenda
 
-  ![Painel do jogo](imagens/painel-do-jogo.png)
+Mês e semana com as **capas** de animes, séries e jogos nos dias certos (episódios novos aparecem sozinhos). Arraste
+para remarcar; no dia, o check marca "assisti hoje" sem concluir a série inteira.
 
-- **Descobrir**: sorteia sugestões do catálogo inteiro por tipo e gênero.
-- **Contas conectadas (opcional)**: MyAnimeList (importa a lista e envia status, nota e episódios) e Steam (lista
-  de desejos, tempo de jogo e jogados recentemente).
-- **Backup**: automático no computador e, se quiser, numa pasta sincronizada ou no seu Google Drive.
-- **7 visuais** (Meia-noite, Retrô, Futurista, Terminal, Arcade, Sakura, Minimalista), claro/escuro e uso completo
-  pelo teclado.
+<p align="center"><img src="imagens/agenda.png" alt="Agenda" width="900"></p>
+
+## Animes
+
+Busque pelo nome (ou cole o link do MyAnimeList/AniList): capa, nota do MAL, episódios e o **próximo episódio com dia e
+hora** vêm sozinhos. Contador de episódios no cartão, nota pessoal de 1 a 10 e, se quiser, **sincronização com a sua lista
+do MyAnimeList** (importa e envia status, nota e episódios). Destaque os favoritos com a ⭐ — ficam no topo.
+
+<p align="center"><img src="imagens/animes.png" alt="Animes" width="900"></p>
+
+## Séries
+
+Notas do IMDb, temporadas e **onde assistir no Brasil** (Netflix, Prime Video, Max, Disney+… pelo JustWatch), com fila,
+"assistindo", pausadas e concluídas.
+
+<p align="center"><img src="imagens/series.png" alt="Séries" width="900"></p>
+
+## Temporadas e lançamentos
+
+**Temporadas**: a temporada de animes como no MAL (atual, anteriores e a próxima), as séries que estrearam em cada
+trimestre e os melhores jogos de cada semestre. **Lançamentos**: só o que saiu com nota alta, com os novos marcados.
+
+<p align="center"><img src="imagens/temporadas.png" alt="Temporadas" width="900"></p>
+
+## Descobrir e notícias
+
+**Descobrir** sorteia sugestões do catálogo inteiro por tipo e gênero (com onde assistir/jogar). **Notícias** reúne
+sites de animes, jogos e séries — salve as que quiser ler depois e tire as que não interessam.
+
+<p align="center"><img src="imagens/descobrir.png" alt="Descobrir" width="900"></p>
+<p align="center"><img src="imagens/noticias.png" alt="Notícias" width="900"></p>
+
+## Jogos
+
+Steam conectada (opcional): lista de desejos, tempo de jogo e o que você jogou recentemente entram sozinhos, sem bagunçar
+o que você organizou. Os rankings da loja (Lançamentos populares, Mais vendidos, Mais aguardados) ficam em Lançamentos.
+Em **Quero comprar**, o app compara o preço na Steam, Nuuvem, Instant Gaming e GOG e destaca o menor.
+
+<p align="center"><img src="imagens/quero-comprar.png" alt="Quero comprar" width="900"></p>
+
+## E mais
+
+- **7 visuais** (Meia-noite, Retrô, Futurista, Terminal, Arcade, Sakura, Minimalista), claro/escuro e uso completo pelo teclado.
+- Arraste cartões para **ordenar do seu jeito**, para outro status ou para outra categoria.
+- **Backup** automático no computador e, se quiser, numa pasta sincronizada ou no seu Google Drive.
+- Categorias próprias com modelos (tarefas, checklist, notas, coleção).
 
 ## Atualizar
 
-Em **Configurações → Geral → Atualizações**, clique em **Procurar atualização**:
-
-- **Versão instalada**: se houver versão nova, ela é baixada em segundo plano e o botão **Reiniciar e instalar**
-  conclui. Suas anotações continuam no lugar.
-- **Versão portátil**: o app avisa e abre esta página para você baixar a versão nova.
+**Configurações → Geral → Atualizações → Procurar atualização.** Na versão instalada, ela baixa, confere e instala
+(botão **Reiniciar e instalar**); suas anotações continuam no lugar. No portátil, o app abre esta página.
 
 ## Do portátil para o instalado (sem perder nada)
 
-No app portátil, vá em **Configurações → Backup e dados → Levar para a versão instalada**. Ele guarda um backup
-completo (anotações e fotos) que a versão instalada encontra e oferece importar na primeira vez que abrir.
-Também dá para fazer à mão: **Exportar backup completo** no portátil e **Importar** no instalado.
+No portátil: **Configurações → Backup e dados → Preparar meus dados**. Instale pelo `Anots-Setup` e abra — ele pergunta
+se quer importar os dados do portátil. (Também dá para fazer à mão: **Exportar backup completo** num e **Importar** no outro.)
 
 ## Seus dados
 
-Tudo fica no seu computador (`%APPDATA%\Anots\` no instalado, `Anots-dados\` ao lado do portátil). O app só acessa a
-internet para buscar dados públicos dos títulos (capas, notas, preços, episódios) e, se você ligar, para as contas
-conectadas e o backup na nuvem. Não há cadastro, anúncios nem coleta de dados.
+Tudo fica no seu computador (`%APPDATA%\Anots\` no instalado, `Anots-dados\` ao lado do portátil). O app só usa a internet
+para dados públicos dos títulos (capas, notas, preços, episódios, notícias), para procurar atualizações e — se você ligar —
+para as contas conectadas e o backup na nuvem. Sem cadastro, anúncios ou coleta de dados.
 
-## Feito com
-
-Electron, React e TypeScript. Uso pessoal; as notas e preços vêm de fontes públicas (Steam, MyAnimeList, AniList,
-IMDb, JustWatch, Metacritic, GOG, Nuuvem, Instant Gaming), respeitando os limites de cada uma.
+<sub>Feito com Electron, React e TypeScript. Notas, preços e notícias vêm de fontes públicas (Steam, MyAnimeList, AniList,
+IMDb, JustWatch, Metacritic, GOG, Nuuvem, Instant Gaming e sites de notícias), respeitando os limites de cada uma.</sub>
