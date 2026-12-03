@@ -6,11 +6,11 @@
 
 <!-- downloads: os links são atualizados sozinhos pelo script de publicação (scripts/publish-release.mjs) -->
 <p align="center">
-  <a href="https://github.com/wesengin/anots-releases/releases/download/v1.0.7/Anots-Setup-1.0.7.exe"><img src="https://img.shields.io/badge/Baixar_instalador-Windows-8b7bff?style=for-the-badge&logo=windows11&logoColor=white" alt="Baixar o instalador para Windows" height="44"></a>
+  <a href="https://github.com/wesengin/anots-releases/releases/download/v1.0.8/Anots-Setup-1.0.8.exe"><img src="https://img.shields.io/badge/Baixar_instalador-Windows-8b7bff?style=for-the-badge&logo=windows11&logoColor=white" alt="Baixar o instalador para Windows" height="44"></a>
   &nbsp;
-  <a href="https://github.com/wesengin/anots-releases/releases/download/v1.0.7/Anots-Portable-1.0.7.zip"><img src="https://img.shields.io/badge/Port%C3%A1til-.zip-14b8a6?style=for-the-badge&logo=files&logoColor=white" alt="Baixar a versão portátil (.zip)" height="44"></a>
+  <a href="https://github.com/wesengin/anots-releases/releases/download/v1.0.8/Anots-Portable-1.0.8.zip"><img src="https://img.shields.io/badge/Port%C3%A1til-.zip-14b8a6?style=for-the-badge&logo=files&logoColor=white" alt="Baixar a versão portátil (.zip)" height="44"></a>
   &nbsp;
-  <a href="https://github.com/wesengin/anots-releases/releases/download/v1.0.7/Anots-Portable-1.0.7.exe"><img src="https://img.shields.io/badge/Port%C3%A1til-.exe-475569?style=for-the-badge&logo=files&logoColor=white" alt="Baixar a versão portátil (.exe)" height="44"></a>
+  <a href="https://github.com/wesengin/anots-releases/releases/download/v1.0.8/Anots-Portable-1.0.8.exe"><img src="https://img.shields.io/badge/Port%C3%A1til-.exe-475569?style=for-the-badge&logo=files&logoColor=white" alt="Baixar a versão portátil (.exe)" height="44"></a>
 </p>
 <p align="center">
   <a href="https://github.com/wesengin/anots-releases/releases/latest"><img src="https://img.shields.io/github/v/release/wesengin/anots-releases?label=vers%C3%A3o&style=flat-square&color=8b7bff" alt="Versão mais nova"></a>
