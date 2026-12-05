@@ -118,8 +118,18 @@ quiser ler depois e tire as que não interessam.
 
 ## Jogos
 
-Steam conectada (opcional): lista de desejos, tempo de jogo e o que você jogou recentemente entram sozinhos, sem bagunçar
-o que você organizou. Os rankings da loja (Lançamentos populares, Mais vendidos, Mais aguardados) ficam em Lançamentos.
+Busque pelo nome ou cole o link da Steam: capa, nota da Steam/Metacritic e plataformas vêm sozinhas. Cada jogo tem
+objetivo (zerar, jogar um pouco ou platinar), status (jogando, lista de desejos, quero comprar, pausado, zerado) e
+separação por **PC, Consoles e Portáteis**. Com a Steam conectada (opcional), lista de desejos, tempo de jogo e o que
+você jogou recentemente entram sozinhos, sem bagunçar o que você organizou.
+
+<p align="center"><img src="imagens/jogos.png" alt="Jogos" width="900"></p>
+
+Em **Lançamentos → Jogos** ficam os mais bem avaliados dos últimos meses (Steam e Metacritic, inclusive de consoles) e
+os rankings da loja: Lançamentos populares, Mais vendidos e Mais aguardados.
+
+<p align="center"><img src="imagens/lancamentos-jogos.png" alt="Lançamentos de jogos" width="900"></p>
+
 Em **Quero comprar**, o app compara o preço na Steam, Nuuvem, Instant Gaming e GOG e destaca o menor.
 
 <p align="center"><img src="imagens/quero-comprar.png" alt="Quero comprar" width="900"></p>
